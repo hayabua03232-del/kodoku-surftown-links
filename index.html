@@ -34,6 +34,7 @@
       -webkit-font-smoothing: antialiased;
       -webkit-tap-highlight-color: transparent;
       min-height: 100%;
+      overflow-x: hidden;
     }
 
     .page {
@@ -47,7 +48,7 @@
     .hero {
       position: relative;
       width: 100%;
-      height: 168px;
+      height: 196px;
       overflow: hidden;
       background-color: #1B2A3A;
     }
@@ -57,7 +58,7 @@
       width: 100%;
       height: 100%;
       object-fit: cover;
-      object-position: 72% 45%;
+      object-position: 62% 38%;
     }
 
     .hero::after {
@@ -65,8 +66,8 @@
       position: absolute;
       inset: 0;
       background:
-        linear-gradient(to bottom, rgba(27, 42, 58, 0.15) 0%, rgba(27, 42, 58, 0.45) 55%, #1B2A3A 100%),
-        linear-gradient(to right, #1B2A3A 0%, rgba(27, 42, 58, 0) 10%, rgba(27, 42, 58, 0) 90%, #1B2A3A 100%);
+        linear-gradient(to bottom, rgba(27, 42, 58, 0.1) 0%, rgba(27, 42, 58, 0.42) 56%, #1B2A3A 100%),
+        linear-gradient(to right, #1B2A3A 0%, rgba(27, 42, 58, 0) 12%, rgba(27, 42, 58, 0) 88%, #1B2A3A 100%);
       pointer-events: none;
     }
 
@@ -109,7 +110,7 @@
 
     .tagline {
       margin: 0;
-      font-size: 14px;
+      font-size: clamp(12.5px, 3.4vw, 14px);
       line-height: 1.6;
       color: #E2E9F0;
     }
@@ -118,7 +119,7 @@
       display: flex;
       flex-direction: column;
       gap: 12px;
-      margin-top: 28px;
+      margin-top: 26px;
       padding: 0 20px;
     }
 
@@ -129,11 +130,11 @@
       justify-content: center;
       width: 100%;
       height: 56px;
-      padding: 0 46px;
+      padding: 0 18px 0 46px;
       border-radius: 12px;
       color: #FFFFFF;
       text-decoration: none;
-      font-size: clamp(13.5px, 3.7vw, 15.5px);
+      font-size: clamp(13px, 3.6vw, 15.5px);
       font-weight: 700;
       line-height: 1.2;
       white-space: nowrap;
@@ -215,10 +216,10 @@
   <main class="page">
     <header>
       <div class="hero" aria-hidden="true">
-        <img class="hero-img" src="header.webp" width="1000" height="333" alt="" fetchpriority="high" decoding="async">
+        <img class="hero-img" src="header.webp" width="902" height="480" alt="" fetchpriority="high" decoding="sync">
       </div>
       <div class="profile">
-        <img class="avatar" src="icon.webp" width="200" height="200" alt="孤独のサーフタウン" fetchpriority="high" decoding="async">
+        <img class="avatar" src="icon.webp" width="192" height="192" alt="孤独のサーフタウン" fetchpriority="high" decoding="sync">
         <h1 class="title">孤独のサーフタウン</h1>
         <div class="accent-line" aria-hidden="true"></div>
         <p class="tagline">38歳、キャブコン1台で日本の海を巡るひとり旅。</p>
